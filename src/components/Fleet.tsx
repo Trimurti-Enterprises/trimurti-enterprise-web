@@ -21,6 +21,8 @@ export interface EquipmentModel {
   capacityNum: number; // for quick filtering in tonnes
   description: string;
   image: string;
+  imageWidth: number;
+  imageHeight: number;
   brand: string;
   boomLength?: string;
   workingRadius?: string;
@@ -40,6 +42,8 @@ const equipmentCatalog: EquipmentModel[] = [
     description:
       'Articulated heavy mobile crane with tight turning radius. Ideal for material handling and structural positioning in compact site conditions.',
     image: '/lovable-uploads/582481b6-7488-47d8-ba5c-0d01d2bd2eaf.webp',
+    imageWidth: 960,
+    imageHeight: 640,
     brand: 'Escorts / ACE',
     boomLength: '18.5m (4-Section Slotted Boom)',
     workingRadius: 'Up to 15m',
@@ -62,6 +66,8 @@ const equipmentCatalog: EquipmentModel[] = [
     description:
       'High-reach hydraulic telescopic crane with multi-axle carrier. Delivers swift highway travel, rapid outrigger setup, and heavy lift capacity.',
     image: '/lovable-uploads/7c9a592a-27ec-4f4d-8eea-3c09e8c4c7bb.webp',
+    imageWidth: 540,
+    imageHeight: 720,
     brand: 'Liebherr / Grove / Sany',
     boomLength: '40m – 52m Telescopic + 16m Lattice Jib',
     workingRadius: 'Up to 48m',
@@ -84,6 +90,8 @@ const equipmentCatalog: EquipmentModel[] = [
     description:
       'Ultra-stable heavy lifting crawler crane with lattice boom. Capable of 100% rated pick-and-carry travel across unpaved and soft construction soils.',
     image: '/lovable-uploads/f2480aab-4988-4b4e-bd2f-91ae71f151dd.webp',
+    imageWidth: 1000,
+    imageHeight: 667,
     brand: 'Kobelco / Manitowoc / Sany',
     boomLength: 'Lattice Boom up to 82m + Fixed Jib',
     workingRadius: 'Up to 60m',
@@ -106,6 +114,8 @@ const equipmentCatalog: EquipmentModel[] = [
     description:
       'High-production track excavators equipped with heavy-duty rock buckets. Engineered for deep excavation, rock breaking, and site mass leveling.',
     image: '/lovable-uploads/36d1f002-692c-4286-80eb-add1f0b3b1bc.webp',
+    imageWidth: 960,
+    imageHeight: 603,
     brand: 'Tata Hitachi / L&T Komatsu',
     boomLength: '6.6m – 7.3m Digging Depth',
     workingRadius: '9.9m Max Reach at Ground Level',
@@ -128,6 +138,8 @@ const equipmentCatalog: EquipmentModel[] = [
     description:
       'Multi-purpose earthmoving workhorse combining front loader bucket with a heavy hydraulic rear digging arm for high agility on construction sites.',
     image: '/lovable-uploads/59f35e5b-3680-4091-a3f3-0f088e85526a.webp',
+    imageWidth: 612,
+    imageHeight: 459,
     brand: 'JCB India',
     boomLength: '4.77m Max Digging Depth',
     workingRadius: '5.4m Reach from Slew Centre',
@@ -150,6 +162,8 @@ const equipmentCatalog: EquipmentModel[] = [
     description:
       'Self-propelled aerial work platforms with safe 4WD rough-terrain capability. Designed for elevated structural inspection, welding, and painting.',
     image: '/lovable-uploads/f2480aab-4988-4b4e-bd2f-91ae71f151dd.webp',
+    imageWidth: 1000,
+    imageHeight: 667,
     brand: 'JLG Industries',
     boomLength: 'Platform Height 24.4m to 45.7m (80–150 Ft)',
     workingRadius: 'Horizontal Outreach up to 23m',
@@ -277,8 +291,11 @@ const Fleet: React.FC<FleetProps> = ({ onSelectMachineForQuote }) => {
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  width={item.imageWidth}
+                  height={item.imageHeight}
                   loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
                 <div className="absolute top-3 left-3 flex gap-2">
@@ -357,6 +374,9 @@ const Fleet: React.FC<FleetProps> = ({ onSelectMachineForQuote }) => {
                   <img
                     src={selectedEquipment.image}
                     alt={selectedEquipment.name}
+                    width={selectedEquipment.imageWidth}
+                    height={selectedEquipment.imageHeight}
+                    decoding="async"
                     className="w-full h-56 object-cover rounded-lg shadow-sm border mb-4"
                   />
                   <div className="p-3 bg-gray-50 rounded-lg border border-gray-200 text-xs space-y-2">

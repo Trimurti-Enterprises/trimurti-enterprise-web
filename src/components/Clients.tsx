@@ -29,8 +29,11 @@ const Clients = () => {
                 <img
                   src={client.logo}
                   alt={client.alt}
-                  className="max-h-14 w-auto max-w-full object-contain transition duration-300 transform group-hover:scale-105"
+                  width={client.width}
+                  height={client.height}
                   loading="lazy"
+                  decoding="async"
+                  className="max-h-14 w-auto max-w-full object-contain transition duration-300 transform group-hover:scale-105"
                 />
               </div>
 

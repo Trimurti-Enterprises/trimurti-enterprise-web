@@ -33,6 +33,9 @@ const Header = () => {
             <img 
               src={branding.logo} 
               alt={`${company.name} Logo`} 
+              width={300}
+              height={96}
+              decoding="async"
               className="h-12 w-auto"
             />
           </div>
@@ -94,6 +97,9 @@ const Header = () => {
             <img 
               src={branding.logo} 
               alt={company.name} 
+              width={300}
+              height={96}
+              decoding="async"
               className="h-8 w-auto"
             />
           </div>
@@ -127,6 +133,9 @@ const Header = () => {
               <img 
                 src={branding.logo} 
                 alt={`${company.name} Logo`} 
+                width={300}
+                height={96}
+                decoding="async"
                 className="h-10 w-auto"
               />
               <button 

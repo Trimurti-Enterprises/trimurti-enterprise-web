@@ -47,6 +47,8 @@ export interface ClientItem {
   variations: string;
   category: string;
   logo: string;
+  width: number;
+  height: number;
   alt: string;
   resourceLink: string;
   scope: string;

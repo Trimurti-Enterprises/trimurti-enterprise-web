@@ -18,6 +18,8 @@ interface ProjectItem {
   equipmentUsed: string;
   description: string;
   image: string;
+  imageWidth: number;
+  imageHeight: number;
   highlight: string;
 }
 
@@ -32,6 +34,8 @@ const projectsData: ProjectItem[] = [
     description:
       'Tandem lifting and precision placement of precast U-girders and pier caps in active urban traffic corridors with night shift execution.',
     image: '/lovable-uploads/7c9a592a-27ec-4f4d-8eea-3c09e8c4c7bb.webp',
+    imageWidth: 540,
+    imageHeight: 720,
     highlight: 'Zero downtime across 45 night lifting shifts',
   },
   {
@@ -44,6 +48,8 @@ const projectsData: ProjectItem[] = [
     description:
       'Turnaround maintenance lift of high-pressure distillation column under strict hazardous area safety protocols and non-sparking rigging.',
     image: '/lovable-uploads/f2480aab-4988-4b4e-bd2f-91ae71f151dd.webp',
+    imageWidth: 1000,
+    imageHeight: 667,
     highlight: 'Executed within tight 72-hour turnaround window',
   },
   {
@@ -56,6 +62,8 @@ const projectsData: ProjectItem[] = [
     description:
       'Rapid material sorting, heavy truss offloading, and structural steel erection for 12,000 sq. meter heavy manufacturing bay.',
     image: '/lovable-uploads/582481b6-7488-47d8-ba5c-0d01d2bd2eaf.webp',
+    imageWidth: 960,
+    imageHeight: 640,
     highlight: 'Over 1,800 MT of structural steel erected safely',
   },
   {
@@ -68,6 +76,8 @@ const projectsData: ProjectItem[] = [
     description:
       'Mass rock cutting, embankment hill slope cutting, and culvert excavation with continuous fleet deployment over 8 months.',
     image: '/lovable-uploads/36d1f002-692c-4286-80eb-add1f0b3b1bc.webp',
+    imageWidth: 960,
+    imageHeight: 603,
     highlight: 'Over 350,000 cu. meters of earth & hard strata cleared',
   },
 ];
@@ -132,8 +142,11 @@ const Projects = () => {
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  width={project.imageWidth}
+                  height={project.imageHeight}
                   loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent" />
                 <div className="absolute top-4 left-4">

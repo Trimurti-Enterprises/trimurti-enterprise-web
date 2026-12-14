@@ -4,10 +4,10 @@ import type { Config } from "tailwindcss";
 export default {
 	darkMode: ["class"],
 	content: [
-		"./pages/**/*.{ts,tsx}",
-		"./components/**/*.{ts,tsx}",
-		"./app/**/*.{ts,tsx}",
-		"./src/**/*.{ts,tsx}",
+		"./src/pages/**/*.{ts,tsx}",
+		"./src/components/*.tsx",
+		"./src/components/ui/{badge,button,dialog,input,label,textarea,toast,toaster}.tsx",
+		"./src/App.tsx",
 	],
 	prefix: "",
 	theme: {

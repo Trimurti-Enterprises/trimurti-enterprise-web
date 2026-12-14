@@ -17,6 +17,10 @@ const Footer = () => {
               <img
                 src={branding.logo}
                 alt={company.name}
+                width={300}
+                height={96}
+                loading="lazy"
+                decoding="async"
                 className="h-10 w-auto bg-white p-1 rounded"
               />
             </div>

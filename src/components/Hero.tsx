@@ -36,11 +36,18 @@ const Hero = () => {
         overflow-hidden pt-24 pb-12"
     >
       {/* Background */}
-      <div
-        className="absolute inset-0 bg-cover bg-center"
-        style={{
-          backgroundImage: `url('/lovable-uploads/f2480aab-4988-4b4e-bd2f-91ae71f151dd.webp')`
-        }}
+      <img
+        src="/lovable-uploads/f2480aab-4988-4b4e-bd2f-91ae71f151dd.webp"
+        srcSet="/lovable-uploads/f2480aab-4988-4b4e-bd2f-91ae71f151dd-640w.webp 640w, /lovable-uploads/f2480aab-4988-4b4e-bd2f-91ae71f151dd.webp 1000w"
+        sizes="100vw"
+        width={1000}
+        height={667}
+        alt=""
+        aria-hidden="true"
+        loading="eager"
+        decoding="async"
+        {...({ fetchpriority: 'high' } as React.ImgHTMLAttributes<HTMLImageElement>)}
+        className="absolute inset-0 w-full h-full object-cover object-center"
       />
 
       {/* Dark overlay */}

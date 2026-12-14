@@ -72,6 +72,8 @@
       "variations": "L&T Construction, Larsen & Toubro",
       "category": "EPC & Infrastructure",
       "logo": "/logos/clients/landt-construction-logo.webp",
+      "width": 400,
+      "height": 200,
       "alt": "Larsen & Toubro Construction Logo",
       "scope": "Metro rail girder lifting, bridge segment erection, highway interchanges"
     },
@@ -81,6 +83,8 @@
       "variations": "JSW Steel",
       "category": "Steel & Heavy Industry",
       "logo": "/logos/clients/JSW_Steel_Logo.svg",
+      "width": 160,
+      "height": 50,
       "alt": "JSW Steel Limited Logo",
       "scope": "Blast furnace overhaul, heavy coil yard handling, mill shutdown support"
     },
@@ -90,6 +94,8 @@
       "variations": "TATA Projects",
       "category": "Urban & Industrial Infrastructure",
       "logo": "/logos/clients/tata-proj-id5eNgXY43_logos.webp",
+      "width": 168,
+      "height": 168,
       "alt": "Tata Projects Logo",
       "scope": "Power plant equipment erection, transmission lines, metro stations"
     },
@@ -99,6 +105,8 @@
       "variations": "Bauer Engineering, BAUER Group",
       "category": "Special Foundation & Deep Piling",
       "logo": "/logos/clients/bauer-group-logo-wide.svg",
+      "width": 156,
+      "height": 78,
       "alt": "BAUER Group Logo",
       "scope": "Hydraulic piling rig assembly, diaphragm wall cage lowering, geotechnical lifting"
     },
@@ -108,6 +116,8 @@
       "variations": "Shapoorji Pallonji & Co.",
       "category": "Commercial & Residential EPC",
       "logo": "/logos/clients/shapoorji-pallonji-icon_splogo_blue.svg",
+      "width": 182,
+      "height": 35,
       "alt": "Shapoorji Pallonji Logo",
       "scope": "Precast panel erection, high-rise structural placement, warehouse framing"
     },
@@ -117,6 +127,8 @@
       "variations": "AFCONS Infra, Afcons Infrastructure",
       "category": "Marine & Underground Transit",
       "logo": "/logos/clients/Afcons-Logo-Rounded.webp",
+      "width": 126,
+      "height": 33,
       "alt": "Afcons Infrastructure Logo",
       "scope": "Coastal road segments, marine jetty piling, heavy flyover pier caps"
     },
@@ -126,6 +138,8 @@
       "variations": "JSSL Structures, JSSL Steel Structures",
       "category": "Structural Steel Fabrication",
       "logo": "/logos/clients/jssl-logo.webp",
+      "width": 118,
+      "height": 73,
       "alt": "JSW Severfield Structures Logo",
       "scope": "Heavy structural steel truss installation, airport terminal framing"
     },
@@ -135,6 +149,8 @@
       "variations": "Reliance Infra, Reliance Industries",
       "category": "Refineries & Petrochemicals",
       "logo": "/logos/clients/Reliance-Industries-Ltd.-Logo-500x281.webp",
+      "width": 367,
+      "height": 200,
       "alt": "Reliance Industries Limited Logo",
       "scope": "Refinery turnaround crane deployment, heavy heat exchanger replacements"
     }
